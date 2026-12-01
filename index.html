@@ -15,17 +15,17 @@
 }
 html{scroll-padding-top:calc(88px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
 h1,h2,h3,.serif{font-family:Newsreader,Georgia,"Times New Roman",serif;font-weight:500;line-height:1.08;margin:0;letter-spacing:-.015em}
-h1{font-size:clamp(2.7rem,8vw,5rem)}
+h1{font-size:clamp(2.2rem,7vw,5rem)}
 h1 em,h2 em{font-style:italic;color:var(--brand)}
-h2{font-size:clamp(1.9rem,4.6vw,3rem)}
+h2{font-size:clamp(1.65rem,4.6vw,3rem)}
 h3{font-size:1.55rem}
 p{margin:0}a{color:inherit}
 :focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:4px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 22px}
 .eyebrow{font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--brand);margin-bottom:18px}
-.lead{color:var(--muted);font-size:1.15rem;max-width:44ch;margin-top:22px}
+.lead{color:var(--muted);font-size:1.1rem;max-width:44ch;margin-top:22px}
 .demo{background:var(--soft);color:var(--ink);border-bottom:1px solid var(--line);text-align:center;font-size:.85rem;padding:9px 16px;letter-spacing:.01em}
 header.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:14px}
@@ -36,7 +36,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;paddi
 .btn:hover{filter:brightness(1.1)}
 .btn.out{background:transparent;color:var(--brand)}
 .btn.sm{padding:11px 20px;font-size:.95rem}
-.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end;padding:70px 0 84px}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end;padding:70px 22px 84px}
 .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .where{margin-top:20px;color:var(--muted);font-size:.95rem}
 .photo{aspect-ratio:4/5;border-radius:3px;background:var(--soft);border:1.5px dashed var(--brand);display:grid;place-items:center;text-align:center;padding:26px;color:var(--brand);font-weight:500}
@@ -70,10 +70,18 @@ footer a{color:var(--ink)}
 .float{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:20;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 @media (max-width:820px){
   .hero,.phases,.row,.guide,.visit{grid-template-columns:1fr}
-  .hero{padding:44px 0 56px;gap:40px}
+  .hero{padding:34px 22px 48px;gap:32px}
   section{padding:58px 0}
   .phases,.visit{gap:44px}.row{gap:6px}
-  .photo{max-width:320px}
+  .photo{max-width:280px}
+  .btn{padding:12px 20px;font-size:.95rem}
+  .btn.sm{padding:9px 14px;font-size:.88rem}
+  .mark b{font-size:1.55rem}.mark span{font-size:.6rem;letter-spacing:.3em}
+  .cta .btn{flex:1 1 auto;text-align:center}
+  .float{padding:10px 16px;font-size:.9rem;right:14px}
+  .lead{font-size:1.05rem}
+  .band blockquote{font-size:1.7rem}
+  .demo{font-size:.78rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -178,7 +186,7 @@ footer a{color:var(--ink)}
 
 <footer class="site">
   <div class="wrap">
-    <span>© 2026 D’Ávila Podologia · Diego D’Ávila · Registro profissional: a informar</span>
+    <span>© 2026 D’Ávila Podologia · Diego D’Ávila · Registro profissional: a informar · v4</span>
     <a href="https://www.instagram.com/podologodiegodavila" target="_blank" rel="noopener">@podologodiegodavila</a>
   </div>
 </footer>
